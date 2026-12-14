@@ -40,15 +40,6 @@ export const experience = [
       'Currently gaining practical experience in MERN Stack Development, working on web development concepts, frontend interfaces, backend integration and full-stack application development.',
     tags: ['MongoDB', 'Express.js', 'React.js', 'Node.js', 'JavaScript', 'HTML', 'CSS'],
   },
-  {
-    title: 'Python Django Intern',
-    place: 'Anishree Technology Pvt. Ltd.',
-    duration: 'March 2023 - May 2023',
-    location: 'Nagpur',
-    description:
-      'Worked with Python and Django concepts, database-driven applications, Django ORM and backend development.',
-    tags: ['Python', 'Django'],
-  },
 ]
 
 export const skills = {
