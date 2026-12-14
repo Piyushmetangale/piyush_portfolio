@@ -44,7 +44,7 @@ export const experience = [
 
 export const skills = {
   Frontend: ['HTML5', 'CSS3', 'JavaScript', 'React.js', 'Bootstrap'],
-  Backend: ['Java', 'Python', 'Django', 'Spring Boot', 'Node.js', 'Express.js'],
+  Backend: ['Java','Spring Boot', 'Node.js', 'Express.js'],
   Database: ['MySQL', 'MongoDB', 'PostgreSQL', 'SQL'],
   Tools: ['GitHub', 'Postman', 'VS Code', 'Figma'],
 }

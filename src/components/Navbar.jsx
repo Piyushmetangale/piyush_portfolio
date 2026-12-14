@@ -1,7 +1,7 @@
 import { useEffect, useState } from 'react'
 import '../styles/Navbar.css'
 
-const links = ['Home', 'About', 'Education', 'Experience', 'Skills', 'Projects', 'Certifications', 'Resume', 'Contact']
+const links = ['Home', 'About', 'Education', 'Experience', 'Skills', 'Projects', 'Certifications', 'Contact']
 
 export default function Navbar() {
   const [open, setOpen] = useState(false)
