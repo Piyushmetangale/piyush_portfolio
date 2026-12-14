@@ -1,0 +1,7 @@
+.skills-note { margin: -20px 0 24px; }
+.skill-list li { margin-top: 14px; }
+.skill-row { display: flex; justify-content: space-between; }
+.skill-row small { color: var(--muted); }
+.bar { height: 6px; margin-top: 5px; border-radius: 6px; background: var(--border); overflow: hidden; }
+.bar div { height: 100%; background: var(--gradient); transform-origin: left; transform: scaleX(0); transition: transform 1s 0.2s; }
+.is-visible .bar div { transform: scaleX(1); }

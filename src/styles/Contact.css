@@ -1,0 +1,6 @@
+.contact-grid { display: grid; grid-template-columns: 1fr 1.4fr; gap: 24px; align-items: start; }
+.contact-grid form { display: flex; flex-direction: column; gap: 16px; }
+.contact-grid label { display: flex; flex-direction: column; gap: 6px; font-size: 0.9rem; }
+.contact-grid input, .contact-grid textarea { width: 100%; padding: 11px 13px; border: 1px solid var(--border); border-radius: 10px; background: var(--bg); color: var(--text); font: inherit; font-size: 1rem; resize: vertical; }
+.contact-grid input:focus, .contact-grid textarea:focus { border-color: var(--purple); }
+@media (max-width: 760px) { .contact-grid { grid-template-columns: 1fr; } }

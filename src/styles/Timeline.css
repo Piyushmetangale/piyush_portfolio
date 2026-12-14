@@ -1,0 +1,4 @@
+.timeline { border-left: 2px solid var(--border); margin-left: 8px; }
+.timeline-item { position: relative; padding-left: 28px; }
+.timeline-item + .timeline-item { margin-top: 28px; }
+.timeline-item::before { content: ''; position: absolute; left: -8px; top: 28px; width: 14px; height: 14px; border-radius: 50%; background: var(--gradient); box-shadow: 0 0 0 4px var(--bg); }

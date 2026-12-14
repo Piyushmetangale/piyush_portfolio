@@ -1,0 +1,5 @@
+.about-grid { display: grid; grid-template-columns: 1.3fr 1fr; gap: 32px; align-items: start; }
+.about-text { color: var(--muted); font-size: 1.08rem; }
+.facts div + div { margin-top: 14px; }
+.facts dt { color: var(--purple); font-size: 0.85rem; }
+@media (max-width: 760px) { .about-grid { grid-template-columns: 1fr; } }
